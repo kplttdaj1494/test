@@ -1,4 +1,4 @@
 <?php
 
-echo PHP_EOL .  'test1 branch';
+echo PHP_EOL .  'cherry-pick branch';
 >
